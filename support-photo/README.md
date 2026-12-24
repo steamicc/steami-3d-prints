@@ -227,9 +227,8 @@ potence n'entre dans le champ de la caméra**.
 
 ## Essais des capteurs
 
-Le dossier [`essais/`](essais/) rassemble des programmes pour la carte, à
-lancer sous la potence afin de valider ses capteurs sur la photo :
-
-- [`essais/reference_ble/`](essais/reference_ble/) : compare la température
-  et l'humidité de la carte à celles d'un thermo-hygromètre Xiaomi
-  LYWSD03MMC (micrologiciel pvvx) reçues par BLE.
+Le programme [`ble/reference-xiaomi`](https://github.com/steamicc/micropython-steami-sample/tree/main/examples/ble/reference-xiaomi)
+compare la température et l'humidité de la carte à celles d'un thermomètre Xiaomi posé à côté.
+L'écran montre les deux mesures : une photo prise sous la potence suffit pour contrôler les capteurs.
+La [page du wiki](https://wiki.steami.cc/docs/software/micropython/explorer/radio/programmes/reference)
+explique comment le lancer.
