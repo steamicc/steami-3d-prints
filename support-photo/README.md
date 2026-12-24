@@ -77,6 +77,9 @@ changent pas.
 
 ## Matériel
 
+- la tête d'un [visualiseur THUSTAND 8 Mpx](https://www.amazon.fr/dp/B09C255SW7),
+  détachée de son bras ;
+  pour une autre caméra, comparer d'abord ses cotes avec [`releves.md`](releves.md) ;
 - 7 vis M5 × 25 à tête cylindrique : une pour la patte, deux pour fixer le
   bras sur le poteau, quatre pour fixer le poteau sur le socle ;
 - 7 écrous M5 ;
@@ -261,7 +264,7 @@ Les tests construisent chaque pièce et interrogent directement la géométrie :
 passages du câble, trous de vis, emboîtement du poteau et du support, pions,
 cales, pince SWD, Jacdac, et surtout qu'**aucune partie de la potence n'entre
 dans le champ de la caméra**. D'autres vérifient que les STL, STEP et plans
-versionnés sont à jour. La CI de steami-tools les lance à chaque PR (job `modele`).
+versionnés sont à jour. La CI du dépôt les lance à chaque PR (job `modele`).
 
 ```bash
 cd support-photo && ~/venvs/build123d/bin/python -m pytest -q tests
@@ -284,8 +287,16 @@ Des plateaux au format du logement du socle rangent le matériel et vont tels
 quels sur le banc, à la place du support V1c. La conception est décrite dans
 [`docs/superpowers/specs/2026-12-19-rangement-plateaux-design.md`](../docs/superpowers/specs/2026-12-19-rangement-plateaux-design.md).
 
-**Ces pièces n'ont pas encore été essayées** : commencer par les éprouvettes,
-et ne lancer la série qu'après l'essai de deux plateaux.
+**État des essais au 2026-12-24** :
+
+- plateau Jacdac : imprimé, des modules s'y posent bien ; les premiers picots, pleins,
+  entraient mal et cassaient : ils sont remplacés par des picots à tige fendue ;
+- éprouvette Jacdac : la carte V1c, le connecteur et le câble y trouvent leur place ;
+- picots et potelets à tige fendue, plateau de carte et pile de plateaux : **pas
+  encore essayés**.
+
+Pour une première impression, suivre l'[ordre des essais](#ordre-des-essais) ; ne
+lancer la série qu'après l'essai de deux plateaux.
 
 | Pièce | Fichier | Position | Quantité |
 |---|---|---|---|
