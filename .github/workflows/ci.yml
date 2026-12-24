@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  # Nom de job stable : c'est le contexte exigé par les règles du dépôt.
+  # Noms de jobs stables : `check` et `modele` sont les contextes exigés par les règles du dépôt.
   # Lint ; les tests de support-photo tournent dans le job `modele`.
   check:
     name: check

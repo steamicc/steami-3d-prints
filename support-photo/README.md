@@ -286,11 +286,14 @@ quels sur le banc, à la place du support V1c. La conception est décrite dans
 
 **État des essais au 2026-12-24** :
 
-- plateau Jacdac : imprimé, des modules s'y posent bien ;
+- plateau Jacdac : imprimé, des modules s'y posent bien ; les premiers picots, pleins,
+  entraient mal et cassaient : ils sont remplacés par des picots à tige fendue ;
 - éprouvette Jacdac : la carte V1c, le connecteur et le câble y trouvent leur place ;
 - picots et potelets à tige fendue, plateau de carte et pile de plateaux : **pas
-  encore essayés**. Commencer par les éprouvettes et quelques picots, et ne lancer
-  la série qu'après l'essai de deux plateaux.
+  encore essayés**.
+
+Pour une première impression, suivre l'[ordre des essais](#ordre-des-essais) ; ne
+lancer la série qu'après l'essai de deux plateaux.
 
 | Pièce | Fichier | Position | Quantité |
 |---|---|---|---|

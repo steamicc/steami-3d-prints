@@ -1,34 +1,37 @@
 # steami-3d-prints
 
 Des accessoires à imprimer en 3D pour la carte [STeaMi](https://www.steami.cc/) V1c : la
-photographier, ranger plusieurs cartes, fixer des modules Jacdac pour un montage.
+photographier, ranger plusieurs cartes, fixer des modules Jacdac (petits
+modules électroniques reliés par câble) pour un montage.
 
 Les fichiers à imprimer (STL) sont dans [`support-photo/stl/`](support-photo/stl/). Le
-[README de `support-photo/`](support-photo/README.md) donne, pour chaque pièce, la position
-d'impression, la quantité et le montage.
+[README de `support-photo/`](support-photo/README.md) explique comment imprimer chaque pièce et
+comment monter la potence.
 
 ## Les objets
 
 | Objet | À quoi il sert | Pour qui | État |
 |---|---|---|---|
-| [Potence photo](support-photo/README.md#principe) | Tenir une caméra au-dessus de la carte, toujours à la même place | Bancs d'essai, enseignants qui montrent la carte à l'écran | Utilisée sur notre banc, [derniers contrôles en cours](https://github.com/steamicc/steami-3d-prints/issues/2) |
-| [Plateau de carte](support-photo/README.md#plateau-de-carte) | Ranger les cartes, une par plateau, en pile | Tous les utilisateurs de la carte | À essayer : seul l'ajustement de la carte est vérifié |
-| [Plateau Jacdac](support-photo/README.md#plateau-jacdac) | Fixer des modules Jacdac sur une table percée, avec des picots | Tous les utilisateurs de modules Jacdac | Table imprimée ; nouveaux picots à essayer |
+| [Potence photo](support-photo/README.md#principe) | Tenir une caméra au-dessus de la carte, toujours à la même place | Bancs d'essai, enseignants qui montrent la carte à l'écran ; caméra de mêmes dimensions que la nôtre | Utilisée sur notre banc, [contrôles à terminer](https://github.com/steamicc/steami-3d-prints/issues/2) |
+| [Plateau de carte](support-photo/README.md#plateau-de-carte) | Ranger les cartes, une par plateau, en pile | Tous les utilisateurs de la carte | Pas encore essayé en entier : seul un morceau, côté connecteur Jacdac, a été vérifié avec la carte |
+| [Plateau Jacdac](support-photo/README.md#plateau-jacdac) | Fixer des modules Jacdac sur une table percée, avec des picots | Tous les utilisateurs de modules Jacdac | Table imprimée ; nouveaux picots et potelets à essayer |
 
-Les deux plateaux s'utilisent seuls. Ils se posent aussi sur le socle de la potence.
+Les deux plateaux s'utilisent seuls. Ils se posent aussi sur le socle (la base) de la potence.
 
-La potence est dessinée pour une caméra précise : vérifier ses cotes dans
-[`releves.md`](support-photo/releves.md) avant d'imprimer.
+La potence ne convient qu'à une caméra de document dont la tête a les mêmes dimensions que la nôtre
+(corps d'environ 100 × 50 × 17 mm). Avant d'imprimer, mesurer la sienne et comparer avec
+[`releves.md`](support-photo/releves.md) ; si elle diffère, il faut modifier le modèle.
 
 ![Deux potelets plantés sur le plateau Jacdac, câble enroulé autour](support-photo/images/potelets.webp)
 
-*Les câbles Jacdac se rangent sur deux potelets plantés dans la table.*
+*Illustration : les câbles Jacdac s'enroulent sur deux potelets plantés dans la table (pas encore
+essayés).*
 
 ## Modifier les pièces
 
 Les pièces sont décrites en Python avec [build123d](https://build123d.readthedocs.io/). Les STL,
-les STEP et les plans cotés sont produits à partir de ce modèle, et la CI vérifie qu'ils sont à
-jour : voir [Modifier le modèle](support-photo/README.md#modifier-le-modèle). Les conceptions sont
+les STEP et les plans cotés sont produits à partir de ce modèle, et des tests automatiques
+vérifient qu'ils sont à jour : voir [Modifier le modèle](support-photo/README.md#modifier-le-modèle). Les conceptions sont
 dans [`docs/superpowers/`](docs/superpowers/).
 
 Une question, un défaut d'impression, une idée d'accessoire :
