@@ -12,15 +12,17 @@ comment monter la potence.
 
 | Objet | À quoi il sert | Pour qui | État |
 |---|---|---|---|
-| [Potence photo](support-photo/README.md#principe) | Tenir une caméra au-dessus de la carte, toujours à la même place | Bancs d'essai, enseignants qui montrent la carte à l'écran ; caméra de mêmes dimensions que la nôtre | Utilisée sur notre banc, [contrôles à terminer](https://github.com/steamicc/steami-3d-prints/issues/2) |
+| [Potence photo](support-photo/README.md#principe) | Tenir une caméra au-dessus de la carte, toujours à la même place | Bancs d'essai, enseignants qui montrent la carte à l'écran ; caméra précise (voir sous le tableau) | Utilisée sur notre banc, [contrôles à terminer](https://github.com/steamicc/steami-3d-prints/issues/2) |
 | [Plateau de carte](support-photo/README.md#plateau-de-carte) | Ranger les cartes, une par plateau, en pile | Tous les utilisateurs de la carte | Pas encore essayé en entier : seul un morceau, côté connecteur Jacdac, a été vérifié avec la carte |
 | [Plateau Jacdac](support-photo/README.md#plateau-jacdac) | Fixer des modules Jacdac sur une table percée, avec des picots | Tous les utilisateurs de modules Jacdac | Table imprimée ; nouveaux picots et potelets à essayer |
 
 Les deux plateaux s'utilisent seuls. Ils se posent aussi sur le socle (la base) de la potence.
 
-La potence ne convient qu'à une caméra de document dont la tête a les mêmes dimensions que la nôtre
-(corps d'environ 100 × 50 × 17 mm). Avant d'imprimer, mesurer la sienne et comparer avec
-[`releves.md`](support-photo/releves.md) ; si elle diffère, il faut modifier le modèle.
+La potence est dessinée pour la tête du
+[visualiseur THUSTAND 8 Mpx](https://www.amazon.fr/dp/B09C255SW7) (corps d'environ
+100 × 50 × 17 mm). Avec une autre caméra, mesurer la tête et comparer avec
+[`releves.md`](support-photo/releves.md) avant d'imprimer ; si elle diffère, il faut modifier le
+modèle.
 
 ![Deux potelets plantés sur le plateau Jacdac, câble enroulé autour](support-photo/images/potelets.webp)
 

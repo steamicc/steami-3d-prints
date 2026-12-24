@@ -77,6 +77,9 @@ changent pas.
 
 ## Matériel
 
+- la tête d'un [visualiseur THUSTAND 8 Mpx](https://www.amazon.fr/dp/B09C255SW7),
+  détachée de son bras ;
+  pour une autre caméra, comparer d'abord ses cotes avec [`releves.md`](releves.md) ;
 - 7 vis M5 × 25 à tête cylindrique : une pour la patte, deux pour fixer le
   bras sur le poteau, quatre pour fixer le poteau sur le socle ;
 - 7 écrous M5 ;
