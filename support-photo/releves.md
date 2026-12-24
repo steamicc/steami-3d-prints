@@ -8,7 +8,7 @@ bout arrondi, vu de dessus.
 
 | Valeur | Mesure | Source | Date |
 |---|---|---|---|
-| Caméra | visualiseur THUSTAND 8 Mpx, <https://www.amazon.fr/dp/B09C255SW7> ; identifiant USB `1bcf:28c4` | utilisateur ; `docs/superpowers/specs/2026-11-27-support-photo-design.md` pour l'identifiant | 2026-12-24 |
+| Caméra | visualiseur KB-700 de marque THUSTAND, <https://www.amazon.fr/dp/B09C255SW7> ; identifiant USB `1bcf:28c4` | utilisateur ; fiche du vendeur pour la référence ; `docs/superpowers/specs/2026-11-27-support-photo-design.md` pour l'identifiant | 2026-12-24 |
 | Champ de la caméra | 140,6 × 105,4 mm, objectif à ~120 mm de la table (23,2 px/mm à 3264 × 2448) | capture d'une règle, graduations analysées | 2026-11-27 |
 | Corps de la tête | 100,06 × 49,76 mm, bout arrondi de rayon 24,88 (demi-largeur) ; une estimation sur photo donnait ~111 × 55 | pied à coulisse | 2026-11-30 |
 | Épaisseur du corps | 17,08 mm sans l'anneau (`tete_epaisseur`) ; les photos donnaient 22,5, d'où un plot 5,4 mm trop haut au premier tirage | pied à coulisse | 2026-11-30 |
