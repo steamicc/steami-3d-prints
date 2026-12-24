@@ -106,7 +106,7 @@ def test_passage_jacdac_a_la_largeur_du_cable(le_plateau):
     assert ((Pos(0, 0, e) * le_plateau) & cable).volume < VIDE
     # de part et d'autre, la traverse est pleine sur toute la hauteur
     for y0 in (y - 5.7, y + 2.8):
-        temoin = boite(x0, y0, -e, 9.5, 2.9, e)
+        temoin = boite(x0, y0, -e, 9.5, 2.9, e) & plateau.bloc_adouci(p)
         assert (le_plateau & temoin).volume == pytest.approx(temoin.volume, abs=0.01)
     # sous le câble aussi, sur 9 mm de haut
     temoin = boite(x0, y - 2.7, 1 - e, 9.5, 5.4, 9)
@@ -119,10 +119,25 @@ def test_jacdac_cote_bord_libre_du_banc():
     assert PARAMS.carte_point(ergot)[0] < 0
 
 
-def test_plein_du_cote_de_j6_et_de_j8(le_plateau):
+def test_bord_ferme_du_cote_de_j6_et_de_j8(le_plateau):
     # ni rainure pour la pince SWD, ni logement pour le connecteur de J6 (demande de l'utilisateur)
-    for x, (_, y) in ((32.5, PARAMS.carte_point(PARAMS.jacdac_gerber[0])), (-48, PARAMS.carte_point(PARAMS.j8_gerber))):
-        temoin = boite(x, y - 3, -PARAMS.support_epaisseur, 10, 6, PARAMS.support_epaisseur)
+    (x0, _), (x1, _) = logement.gabarit(PARAMS)
+    e, w = PARAMS.support_epaisseur, PARAMS.paroi - 0.05
+    for x, (_, y) in ((x1 - w, PARAMS.carte_point(PARAMS.jacdac_gerber[0])), (x0, PARAMS.carte_point(PARAMS.j8_gerber))):
+        temoin = boite(x, y - 3, -e, w, 6, e) & plateau.bloc_adouci(PARAMS)
+        assert (le_plateau & temoin).volume == pytest.approx(temoin.volume, abs=0.01)
+
+
+def test_sans_encoche_pour_les_doigts(le_plateau):
+    # la carte reste dans son plateau, et se pousse par-dessous : la paroi en suit le contour (demande de l'utilisateur)
+    p = PARAMS
+    contour = plateau.contour_sans_fentes(p)
+    anneau = plaque(offset(contour, p.paroi, kind=Kind.ARC) - offset(contour, p.jeu_carte + 0.1, kind=Kind.ARC),
+                    -p.pcb_epaisseur, p.pcb_epaisseur)
+    for sx in (-1, 1):
+        x, y = sx * p.doigt_gerber[0], p.doigt_gerber[1]
+        temoin = carte.repere_carte(p, anneau & boite(x - 5, y - 9, -5, 10, 18, 6))
+        assert temoin.volume > 1
         assert (le_plateau & temoin).volume == pytest.approx(temoin.volume, abs=0.01)
 
 
@@ -167,12 +182,54 @@ def test_pas_de_toit_en_porte_a_faux(le_plateau):
     assert sum(f.area for f in toits) < 1
 
 
-def test_bords_lateraux_pleins(le_plateau):
+def test_bords_lateraux_sans_encoche(le_plateau):
     # entre Jacdac et les pions de pile, les deux bords sont droits, sans encoche
-    e = PARAMS.support_epaisseur
+    e, w, c = PARAMS.support_epaisseur, PARAMS.paroi - 0.05, PARAMS.chanfrein_dessous
     (x0, _), (x1, _) = logement.gabarit(PARAMS)
-    for temoin in (boite(x0, 25, -e, 5, 40, e), boite(x1 - 5, 25, -e, 5, 40, e)):
+    for temoin in (boite(x0, 25, c - e, w, 40, e - c), boite(x1 - w, 25, c - e, w, 40, e - c)):
         assert (le_plateau & temoin).volume == pytest.approx(temoin.volume, abs=0.01)
+
+
+# --- Impression ----------------------------------------------------------------------------
+def faces_vers_le_bas(piece):
+    """Faces en surplomb, hors du dessous posé sur le plateau de l'imprimante : (face, composante z de la normale)."""
+    dessous = piece.bounding_box().min.Z
+    normales = [(f, f.normal_at().Z) for f in piece.faces()]
+    return [(f, nz) for f, nz in normales if nz < -0.01 and f.center().Z > dessous + 1e-3]
+
+
+def test_pentes_a_45_degres_au_plus(le_plateau):
+    # pente ou plafond : rien entre les deux
+    assert all(nz > -0.708 or nz < -0.99 for _, nz in faces_vers_le_bas(le_plateau))
+
+
+def test_plafonds_courts(le_plateau):
+    # chaque plafond est un pont, tenu de deux côtés opposés, d'au plus la largeur de la fiche USB-C
+    plafonds = [f for f, nz in faces_vers_le_bas(le_plateau) if nz < -0.99]
+    for f in plafonds:
+        taille = f.oriented_bounding_box().size
+        cotes = sorted((taille.X, taille.Y, taille.Z))
+        assert cotes[1] <= PARAMS.usb_largeur + 0.01
+    assert sum(f.area for f in plafonds) < 320
+
+
+def test_canal_de_batterie_ouvert_dessus(le_plateau):
+    b = logement.batterie_tunnel(PARAMS).bounding_box()
+    dessus = boite(b.min.X, b.min.Y, b.min.Z, 100, b.size.Y, 1 - b.min.Z)
+    assert (le_plateau & dessus).volume < VIDE
+
+
+def test_pas_de_peau_entre_les_pions_et_le_bord(le_plateau):
+    # il restait 0,2 mm au droit de chaque trou, moins qu'une ligne de buse
+    y0, e = logement.gabarit(PARAMS)[0][1], PARAMS.support_epaisseur
+    for x, _ in PARAMS.pions:
+        assert (le_plateau & boite(x - 0.9, y0, -e, 1.8, 1, 3)).volume < VIDE
+
+
+def test_evidements(le_plateau):
+    # une zone de chaque côté de la rainure USB-C, et une sous Jacdac
+    assert len(plateau.evidements(plateau.params_plateau(PARAMS)).solids()) == 3
+    assert le_plateau.volume < 27_000  # 101 cm³ avant de les ouvrir
 
 
 # --- Pile ----------------------------------------------------------------------------------

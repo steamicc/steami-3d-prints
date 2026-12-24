@@ -34,8 +34,9 @@ def carte_face(p):
     return Polygon(*p.carte_contour, align=None)
 
 
-def cuvette(p, pince=True, grove=True):
-    """Volume retiré du support (dessus du support à z = 0), avec ou sans la rainure de la pince SWD et les poches Grove."""
+def cuvette(p, pince=True, grove=True, doigts=True):
+    """Volume retiré du support (dessus du support à z = 0), avec ou sans la rainure de la pince SWD, les poches Grove
+    et les encoches pour les doigts."""
     pcb, zc = p.pcb_epaisseur, p.z_creux
     face = carte_face(p)
     # logement du circuit : il repose sur le rebord à z = -pcb_epaisseur
@@ -43,7 +44,7 @@ def cuvette(p, pince=True, grove=True):
     # creux sous la carte, pour les composants du dessous
     volume += plaque(offset(face, -p.rebord, kind=Kind.ARC), -zc, zc + 1)
     # encoches pour les doigts
-    for sx in (-1, 1):
+    for sx in (-1, 1) if doigts else ():
         volume += cylindre(sx * p.doigt_gerber[0], p.doigt_gerber[1], -zc, p.doigt_rayon, zc + 1)
     # place des connecteurs Grove (V1b) : rebord ouvert, sous le circuit seulement
     if grove:

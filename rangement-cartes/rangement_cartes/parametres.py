@@ -14,6 +14,12 @@ class ParamsRangement(ParamsLogement):
     jeu_traverse: float = 1  # entre le bout du manchon, connecteur sorti de la carte, et la traverse
     encoche_cable: tuple = (3, 1)  # profondeur dessus, dessous : il reste 9 mm de traverse
     passage_cable: float = 5.5  # largeur des encoches : celle du câble, et 0,5 mm de jeu par côté
+    traverse_usb: float = 10  # seul fond de la rainure USB-C : comme celle de Jacdac, elle referme le cadre
+    paroi: float = 1.7  # autour des évidements : quatre lignes d'une buse de 0,4 mm, donc sans remplissage
+    evidement_rayon: float = 3  # angles des évidements
+    coin_rayon: float = 4  # coins du plateau
+    chanfrein_dessous: float = 0.4  # contre le pied d'éléphant de la première couche
+    ouverture_pion: float = 2  # trous des pions du banc, ouverts vers le bord : plus étroit que le pion, Ø 4
     etiquette: tuple = (30, 9, 0.4)  # creux pour l'étiquette, face +Y : largeur, hauteur, profondeur
     etiquette_x: float = 20  # centre, à l'écart de la rainure USB-C
 
