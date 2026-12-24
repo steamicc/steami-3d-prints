@@ -261,7 +261,7 @@ Les tests construisent chaque pièce et interrogent directement la géométrie :
 passages du câble, trous de vis, emboîtement du poteau et du support, pions,
 cales, pince SWD, Jacdac, et surtout qu'**aucune partie de la potence n'entre
 dans le champ de la caméra**. D'autres vérifient que les STL, STEP et plans
-versionnés sont à jour. La CI de steami-tools les lance à chaque PR (job `modele`).
+versionnés sont à jour. La CI du dépôt les lance à chaque PR (job `modele`).
 
 ```bash
 cd support-photo && ~/venvs/build123d/bin/python -m pytest -q tests
@@ -284,8 +284,13 @@ Des plateaux au format du logement du socle rangent le matériel et vont tels
 quels sur le banc, à la place du support V1c. La conception est décrite dans
 [`docs/superpowers/specs/2026-12-19-rangement-plateaux-design.md`](../docs/superpowers/specs/2026-12-19-rangement-plateaux-design.md).
 
-**Ces pièces n'ont pas encore été essayées** : commencer par les éprouvettes,
-et ne lancer la série qu'après l'essai de deux plateaux.
+**État des essais au 2026-12-24** :
+
+- plateau Jacdac : imprimé, des modules s'y posent bien ;
+- éprouvette Jacdac : la carte V1c, le connecteur et le câble y trouvent leur place ;
+- picots et potelets à tige fendue, plateau de carte et pile de plateaux : **pas
+  encore essayés**. Commencer par les éprouvettes et quelques picots, et ne lancer
+  la série qu'après l'essai de deux plateaux.
 
 | Pièce | Fichier | Position | Quantité |
 |---|---|---|---|
