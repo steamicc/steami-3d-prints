@@ -1,0 +1,36 @@
+{
+  "cotes": {
+    "largeur": 39.0,
+    "longueur": 45.05,
+    "logement_ecran": 36,
+    "trous_avant_x": 28.02,
+    "trous_languette_x": 17.4,
+    "trous_y": 32.75,
+    "creux": 33.8,
+    "trou_diametre": 2.9,
+    "epaisseur": 5.7,
+    "fond_ecran": 3.75
+  },
+  "contours": [
+    [
+      12.5,
+      -18.31,
+      -52.52
+    ],
+    [
+      12.5,
+      18.31,
+      -52.52
+    ],
+    [
+      275.8,
+      0.0,
+      -8.39
+    ],
+    [
+      457.3,
+      80.0,
+      -6.72
+    ]
+  ]
+}
