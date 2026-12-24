@@ -155,3 +155,24 @@ class ParamsLogement(ParamsCarte):
     @property
     def pions(self):  # pion 1 : trou rond ; pion 2 : boutonnière
         return tuple((x, self.logement[0][1] + 2.5) for x in (5, -50))
+
+
+@dataclass(frozen=True)
+class ParamsEC30:
+    """Table percée pour les modules Jacdac au format EC30, picots et potelets. Sources : ../table-jacdac/releves.md."""
+
+    grille: tuple = (10, 12)  # trous : colonnes, rangées
+    grille_pas: float = 10  # pas des trous de fixation EC30
+    grille_origine: tuple = (0, 0)  # premier trou
+    table_epaisseur: float = 4
+
+    picot_tige: tuple = (4, 3.8)  # diamètre, longueur : ne dépasse pas sous la table
+    jeu_tige: float = 0.1  # par côté : trou 3 de l'éprouvette, le picot entre et sort sans forcer (2026-12-22)
+    serrage_tige: float = 0.1  # par côté : la tige fendue, au repos, dépasse le trou ; ses moitiés se referment (2026-12-24)
+    picot_fente: tuple = (0.8, 3)  # largeur, entame au-dessus de la tige : les moitiés font ressort
+    picot_meplat: float = 1.3  # de l'axe au méplat d'impression : le téton (Ø 2,9) touche encore le plateau
+    chanfrein_tige: float = 0.4  # bout des tiges et entrée des trous : pied d'éléphant de la première couche
+    picot_collerette: tuple = (5, 6)  # diamètre, hauteur : le connecteur branché passe sous le module
+    picot_teton: tuple = (2.9, 3)  # diamètre, hauteur, pour le trou EC30 de 3,1 mm
+    potelet: tuple = (6, 25, 9)  # diamètre, hauteur, diamètre de la tête
+    module_bord: tuple = (2.5, 1.5)  # EC30 : du trou au bord, puis dépassement du connecteur

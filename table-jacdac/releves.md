@@ -1,6 +1,6 @@
 # Relevés pour la table Jacdac
 
-Valeurs utilisées dans `table_jacdac/parametres.py`. Le câble et le connecteur Jacdac sont
+Valeurs utilisées dans `ParamsEC30`, de `commun/parametres.py`. Le câble et le connecteur Jacdac sont
 dans [`commun/releves.md`](../commun/releves.md).
 
 | Valeur | Mesure | Source | Date |

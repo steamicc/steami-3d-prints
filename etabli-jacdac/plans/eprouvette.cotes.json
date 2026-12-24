@@ -1,0 +1,46 @@
+{
+  "cotes": {
+    "bloc_largeur": 69.8,
+    "bloc_profondeur": 49.8,
+    "trou_tige": 4.2,
+    "pions_carte": 55.0,
+    "tiroir_largeur": 58.8,
+    "tiroir_profondeur_interieure": 37.0,
+    "logement_largeur": 59.8,
+    "hauteur": 25.0,
+    "tiroir_hauteur": 13.6,
+    "cle_largeur": 5.6
+  },
+  "contours": [
+    [
+      40.4,
+      125.0,
+      -54.0
+    ],
+    [
+      131.9,
+      35.0,
+      -60.81
+    ],
+    [
+      403.4,
+      140.0,
+      25.54
+    ],
+    [
+      513.0,
+      35.0,
+      -48.11
+    ],
+    [
+      702.1,
+      140.0,
+      32.93
+    ],
+    [
+      2973.8,
+      35.12,
+      25.09
+    ]
+  ]
+}
