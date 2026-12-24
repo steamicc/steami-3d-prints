@@ -37,7 +37,7 @@ def test_dossier_complet(objet):
 
 @pytest.mark.parametrize("objet", list(OBJETS))
 def test_modele_independant_des_autres_objets(objet):
-    # un objet ne s'appuie que sur commun/ : il se modifie, ou se retire, sans toucher aux autres
+    # un objet ne s'appuie que sur commun/ : son modèle se modifie sans toucher aux autres
     autres = [paquet(o) for o in OBJETS if o != objet]
     code = (f"import sys, commun; from commun.objets import livrables; livrables({objet!r}); "
             f"print([m for m in {autres!r} if m in sys.modules])")

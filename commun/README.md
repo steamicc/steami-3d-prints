@@ -33,6 +33,8 @@ Après une modification, régénérer les STL, les STEP et les plans cotés :
 ~/venvs/build123d/bin/python -m commun.exporter table-jacdac --stl    # un objet ; ou --step, --plans
 ```
 
+Après un changement dans `commun/`, exporter tous les objets : ils en dépendent tous.
+
 ## Tester
 
 ```bash
@@ -60,7 +62,11 @@ mon-objet/
 exemple court. L'export et les tests des livrables trouvent l'objet seuls. Reste à l'ajouter au
 tableau du [README](../README.md).
 
-Le modèle d'un objet n'importe que `commun` : il se modifie sans toucher aux autres. Pour un
+Donner aux fichiers de test un nom unique dans le dépôt (`test_cotes_mon_objet.py`) : deux noms
+identiques arrêtent pytest.
+
+Le modèle d'un objet n'importe que `commun` : il se modifie sans toucher aux autres. Les tests
+peuvent importer d'autres objets, pour vérifier que les pièces vont ensemble. Pour un
 objet qui reçoit la carte, partir de `ParamsCarte` ; pour un objet qui se pose sur le socle ou
 dans la pile, partir de `ParamsLogement`.
 

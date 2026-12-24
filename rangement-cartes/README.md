@@ -45,7 +45,8 @@ du dessus.
 2. Ajustement des pions, avec deux exemplaires de l'éprouvette des trous de la
    [table Jacdac](../table-jacdac/README.md) (`eprouvette-trous.stl`) : emboîter le pion
    de l'une dans le trou de l'autre. Il doit entrer sans forcer ; sinon, augmenter
-   `jeu_pion` (`commun/parametres.py`).
+   `jeu_pion` (`commun/parametres.py`) et régénérer **tous** les objets : cette cote sert aussi
+   à l'éprouvette, à la table et au support V1c.
 3. Un plateau de carte, posé sur une table ou sur le socle de la potence.
 4. Un second plateau : essayer la pile, câbles branchés.
 5. La série.
@@ -60,3 +61,5 @@ Depuis la racine du dépôt :
 ```bash
 ~/venvs/build123d/bin/python -m commun.exporter rangement-cartes
 ```
+
+Après un changement dans `commun/`, lancer la commande sans nom d'objet : elle régénère tout.
