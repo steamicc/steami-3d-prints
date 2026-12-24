@@ -57,6 +57,20 @@ class ParamsCarte:
     jacdac_recouvrement: float = 4  # estimation : longueur du connecteur engagée sur la carte
     jeu_jacdac: float = 1
 
+    # --- Croix, boutons et LED de la V1c, sur le dessus (STEP et fiche SKRHABE010, 2026-12-24) ---
+    croix_gerber: tuple = (-13.5, -40.5)
+    croix_manche: tuple = (1.95, 3.3, 5)  # manche carré, dans l'axe de la carte : côté, z du bas, z du sommet
+    croix_pivot: float = 0.49  # hauteur du centre de rotation du manche
+    menu_gerber: tuple = (0, -40.5)
+    bouton_a_gerber: tuple = (14.5, -36.5)
+    bouton_b_gerber: tuple = (10.5, -40.5)
+    bouton_sommet: float = 3.8  # poussoir au repos
+    bouton_corps: float = 3.65  # hauteur du corps autour du poussoir ; 3,35 dans le STEP, valeur prudente gardée
+    led_rgb_gerber: tuple = (0, -32)
+    led_dap_com_gerber: tuple = (12.63, -29.42)  # milieu des deux LED
+    trous_bas_gerber: tuple = ((-21.57, -54.21), (21.61, -54.21))  # les deux trous du bout micro:bit près des bords
+    trou_bas_diametre: float = 4
+
     # --- Grandeurs dérivées --------------------------------------------------------------
     @property
     def carte_rotation(self):  # carte non tournée ; ParamsLogement peut la tourner
