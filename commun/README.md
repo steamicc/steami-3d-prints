@@ -6,10 +6,11 @@ pièce.
 
 | Fichier | Rôle |
 |---|---|
-| `parametres.py` | cotes de la carte (`ParamsCarte`) et format du logement (`ParamsLogement`), avec leur origine |
+| `parametres.py` | cotes de la carte (`ParamsCarte`), format du logement (`ParamsLogement`) et grille Jacdac (`ParamsEC30`), avec leur origine |
 | `releves.md` | mesures de la carte et de ses câbles |
 | `carte.py`, `contour.py`, `carte_contour.json` | placement et contour de la carte, volumes de contrôle (pince, Jacdac, USB-C, Grove) |
 | `logement.py` | format des plateaux et du socle : contour, pions, pile, passage de la batterie |
+| `ec30.py` | grille percée, picots, potelets et modules Jacdac |
 | `formes.py`, `plans.py` | formes simples, dessin des plans cotés |
 | `objets.py`, `exporter.py` | recherche des objets, export des STL, STEP et plans |
 | `lecture_stl.py` | lecture des STL pour les tests et les illustrations |

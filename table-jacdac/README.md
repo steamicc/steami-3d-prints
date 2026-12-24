@@ -62,13 +62,15 @@ les potelets viennent des STL, le câble est dessiné.
 2. Imprimer la table, puis la série de picots.
 
 Le trou 3 (`jeu_tige`, 0,1 mm) vient du premier essai, le 2026-12-22. Après un changement
-de `serrage_tige` ou de `jeu_tige` (`table_jacdac/parametres.py`), **régénérer les fichiers
+de `serrage_tige` ou de `jeu_tige` (`ParamsEC30`, dans `commun/parametres.py`), **régénérer les fichiers
 avant d'imprimer**.
 
 ## Modifier le modèle
 
-Les cotes sont dans `table_jacdac/parametres.py`, avec leur origine dans
-[`releves.md`](releves.md) ; les formes sont dans `table_jacdac/table.py`. Installation et
+Les cotes de la table sont dans `table_jacdac/parametres.py` ; celles des trous, des picots et des
+potelets, partagées avec l'[établi](../etabli-jacdac/README.md), dans `commun/parametres.py`
+(`ParamsEC30`), avec leur origine dans [`releves.md`](releves.md). Les formes sont dans
+`table_jacdac/table.py` et `commun/ec30.py`. Installation et
 tests : [`commun/README.md`](../commun/README.md). Depuis la racine du dépôt :
 
 ```bash
