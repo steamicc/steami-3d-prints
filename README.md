@@ -1,7 +1,7 @@
 # steami-3d-prints
 
 Des accessoires à imprimer en 3D pour la carte [STeaMi](https://www.steami.cc/) V1c : la
-photographier, tenir son écran, ranger plusieurs cartes, fixer des modules Jacdac (petits
+photographier, la porter sur soi, tenir son écran, ranger plusieurs cartes, fixer des modules Jacdac (petits
 modules électroniques reliés par câble) pour un montage.
 
 Chaque objet a son dossier : un README qui explique comment l'imprimer et l'utiliser, et les
@@ -15,6 +15,7 @@ fichiers à imprimer dans `stl/`.
 | [Rangement des cartes](rangement-cartes/README.md) | Ranger les cartes, une par plateau, en pile | Tous les utilisateurs de la carte | Pas encore essayé en entier : seul un morceau, côté connecteur Jacdac, a été vérifié avec la carte |
 | [Table Jacdac](table-jacdac/README.md) | Fixer des modules Jacdac sur une table percée, avec des picots | Tous les utilisateurs de modules Jacdac | Table imprimée ; nouveaux picots et potelets à essayer |
 | [Support de l'écran](support-ecran/README.md) | Tenir l'écran rond au-dessus du circuit | Remplacer un support cassé, sur une V1c | Forme reprise de la pièce d'origine ; tirage à partir de ce dépôt pas encore essayé |
+| [Boîtier de protection](boitier/README.md) | Porter la carte et sa batterie, autour du cou ou au bras | Mesures personnelles, activités radio, sport | En cours : un morceau à imprimer pour essayer les boutons |
 
 Chaque objet s'utilise seul. Les plateaux de rangement et la table Jacdac ont le même format : ils
 s'empilent, et se posent aussi sur le socle (la base) de la potence.
