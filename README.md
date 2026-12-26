@@ -19,6 +19,7 @@ fichiers à imprimer dans `stl/`.
 | [Support de l'écran](support-ecran/README.md) | Tenir l'écran rond au-dessus du circuit | Remplacer un support cassé, sur une V1c | Forme reprise de la pièce d'origine ; tirage à partir de ce dépôt pas encore essayé |
 | [Socle de mesure](socle-mesure/README.md) | Poser la carte à plat pour une longue mesure, et cacher sa lueur la nuit | Relevés de plusieurs heures : bruit, confort d'une pièce, chambre la nuit | Prototype à imprimer et à essayer |
 | [Support du Light Sensor](support-lumiere/README.md) | Tenir le capteur de lumière Jacdac à plat, ou face à la pièce | Mesures de lumière : ensoleillement, éclairage d'un lieu, chambre la nuit | Prototype à imprimer et à essayer |
+| [Support du Magnet Sensor](support-aimant/README.md) | Tenir le capteur d'aimant Jacdac à la bonne distance d'un aimant | Pendule, éolienne, anémomètre | En cours : une éprouvette à imprimer pour mesurer la distance de détection |
 | [Boîtier de protection](boitier/README.md) | Porter la carte et sa batterie, autour du cou ou au bras | Mesures personnelles, activités radio, sport | En cours : un morceau à imprimer pour essayer les boutons |
 
 Chaque objet s'utilise seul. Les plateaux de rangement et la table Jacdac ont le même format : ils

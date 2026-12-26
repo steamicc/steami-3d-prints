@@ -1,0 +1,16 @@
+{
+  "cotes": {
+    "largeur": 36.0,
+    "hauteur": 40.0,
+    "trous_x": 20.0,
+    "trous_y": 20.0,
+    "diametre_trou": 4.2
+  },
+  "contours": [
+    [
+      1384.6,
+      -0.0,
+      19.78
+    ]
+  ]
+}
