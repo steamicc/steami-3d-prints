@@ -1,0 +1,24 @@
+{
+  "cotes": {
+    "rainures_largeur": 52.18,
+    "rainure_epaisseur": 1.9,
+    "ouverture": 44.0,
+    "place_des_composants": 5.85,
+    "largeur": 90.0,
+    "longueur": 87.0,
+    "capteur_avant": 23.3,
+    "capteur_axe": 23.25
+  },
+  "contours": [
+    [
+      631.0,
+      -0.0,
+      10.43
+    ],
+    [
+      7773.2,
+      139.96,
+      18.62
+    ]
+  ]
+}
