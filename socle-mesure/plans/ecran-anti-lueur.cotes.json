@@ -1,0 +1,17 @@
+{
+  "cotes": {
+    "longueur": 150.0,
+    "hauteur": 92.0,
+    "languettes_entraxe": 90.0,
+    "languette_largeur": 14.0,
+    "languette_longueur": 12.5,
+    "encoche": 7.0
+  },
+  "contours": [
+    [
+      14124.8,
+      -4.89,
+      42.79
+    ]
+  ]
+}
