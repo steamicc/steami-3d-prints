@@ -1,9 +1,9 @@
 # steami-3d-prints
 
 Des accessoires à imprimer en 3D pour la carte [STeaMi](https://www.steami.cc/) V1c : la
-photographier, la porter sur soi, la poser pour une longue mesure, tenir son écran, ranger plusieurs
-cartes, fixer des modules Jacdac (petits modules électroniques reliés par câble) pour un montage ou
-une mesure.
+photographier, la porter sur soi, la poser pour une longue mesure, la tenir debout, tenir son écran,
+ranger plusieurs cartes, fixer des modules Jacdac (petits modules électroniques reliés par câble)
+pour un montage ou une mesure.
 
 Chaque objet a son dossier : un README qui explique comment l'imprimer et l'utiliser, et les
 fichiers à imprimer dans `stl/`.
@@ -20,6 +20,7 @@ fichiers à imprimer dans `stl/`.
 | [Socle de mesure](socle-mesure/README.md) | Poser la carte à plat pour une longue mesure, et cacher sa lueur la nuit | Relevés de plusieurs heures : bruit, confort d'une pièce, chambre la nuit | Prototype à imprimer et à essayer |
 | [Support du Light Sensor](support-lumiere/README.md) | Tenir le capteur de lumière Jacdac à plat, ou face à la pièce | Mesures de lumière : ensoleillement, éclairage d'un lieu, chambre la nuit | Prototype à imprimer et à essayer |
 | [Support du Magnet Sensor](support-aimant/README.md) | Tenir le capteur d'aimant Jacdac à la bonne distance d'un aimant | Pendule, éolienne, anémomètre | En cours : une éprouvette à imprimer pour mesurer la distance de détection |
+| [Support debout](support-debout/README.md) | Tenir la carte debout, capteur de distance vers l'avant | Mesures de distance : chariot, plan incliné | Prototype à imprimer et à essayer |
 | [Boîtier de protection](boitier/README.md) | Porter la carte et sa batterie, autour du cou ou au bras | Mesures personnelles, activités radio, sport | En cours : un morceau à imprimer pour essayer les boutons |
 
 Chaque objet s'utilise seul. Les plateaux de rangement et la table Jacdac ont le même format : ils
