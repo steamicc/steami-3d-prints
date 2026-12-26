@@ -1,0 +1,25 @@
+{
+  "cotes": {
+    "longueur": 90.0,
+    "trous_module": 20.0,
+    "trous_feuille": 40.0,
+    "diametre_trou": 4.2,
+    "fente_longueur": 13.0,
+    "bord_a_fente": 7.5,
+    "largeur": 54.0,
+    "hauteur": 40.0,
+    "pieds": 43.28
+  },
+  "contours": [
+    [
+      433.7,
+      131.44,
+      -12.13
+    ],
+    [
+      4634.0,
+      -0.0,
+      0.14
+    ]
+  ]
+}
