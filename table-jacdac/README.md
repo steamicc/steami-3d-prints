@@ -4,9 +4,9 @@ Une table percée sur laquelle se fixent des modules
 [Jacdac](https://jacdac.github.io/jacdac-docs/), pour préparer un montage et le garder en
 place. Elle a le format des [plateaux de rangement](../rangement-cartes/README.md).
 
-**État au 2026-12-24** : la table est imprimée et des modules s'y posent bien. Les premiers
-picots, pleins, entraient mal et cassaient ; ils sont remplacés par des picots à tige
-fendue. Ces picots et les potelets n'ont **pas encore été essayés**.
+**État au 2026-12-30** : la table est imprimée et des modules s'y posent bien. Les premiers
+picots, pleins, entraient mal et cassaient ; les picots à tige fendue qui les remplacent
+sont imprimés et conviennent. Les potelets n'ont **pas encore été essayés**.
 
 ## Pièces à imprimer
 
