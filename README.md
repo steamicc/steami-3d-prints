@@ -14,7 +14,7 @@ fichiers à imprimer dans `stl/`.
 |---|---|---|---|
 | [Potence photo](support-photo/README.md) | Tenir une caméra au-dessus de la carte, toujours à la même place | Bancs d'essai, enseignants qui montrent la carte à l'écran ; caméra KB-700 (voir sous le tableau) | Utilisée sur notre banc, [contrôles à terminer](https://github.com/steamicc/steami-3d-prints/issues/2) |
 | [Rangement des cartes](rangement-cartes/README.md) | Ranger les cartes, une par plateau, en pile | Tous les utilisateurs de la carte | Pas encore essayé en entier : seul un morceau, côté connecteur Jacdac, a été vérifié avec la carte |
-| [Table Jacdac](table-jacdac/README.md) | Fixer des modules Jacdac sur une table percée, avec des picots | Tous les utilisateurs de modules Jacdac | Table imprimée ; nouveaux picots et potelets à essayer |
+| [Table Jacdac](table-jacdac/README.md) | Fixer des modules Jacdac sur une table percée, avec des picots | Tous les utilisateurs de modules Jacdac | Table et picots imprimés, ils conviennent ; potelets à essayer |
 | [Établi Jacdac](etabli-jacdac/README.md) | Préparer un grand montage Jacdac et ranger les modules dans des tiroirs | Montages d'une dizaine de modules | En cours : un bloc miniature à imprimer pour essayer le tiroir et l'assemblage |
 | [Support de l'écran](support-ecran/README.md) | Tenir l'écran rond au-dessus du circuit | Remplacer un support cassé, sur une V1c | Forme reprise de la pièce d'origine ; tirage à partir de ce dépôt pas encore essayé |
 | [Socle de mesure](socle-mesure/README.md) | Poser la carte à plat pour une longue mesure, et cacher sa lueur la nuit | Relevés de plusieurs heures : bruit, confort d'une pièce, chambre la nuit | Prototype à imprimer et à essayer |
