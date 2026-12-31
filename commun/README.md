@@ -44,7 +44,7 @@ Après un changement dans `commun/`, exporter tous les objets : ils en dépenden
 
 Prévoir environ cinq minutes. Les tests construisent chaque pièce et interrogent sa
 géométrie. D'autres vérifient que les STL, STEP et plans versionnés sont à jour. La CI les
-lance à chaque PR (job `modele`).
+lance à chaque PR (job `tests`).
 
 ## Ajouter un objet
 
