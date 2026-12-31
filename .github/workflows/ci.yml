@@ -13,10 +13,10 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  # Noms de jobs stables : `check` et `modele` sont les contextes exigés par les règles du dépôt.
-  # Lint ; les tests des objets tournent dans le job `modele`.
-  check:
-    name: check
+  # Noms de jobs stables : `lint` et `tests` sont les contextes exigés par les règles du dépôt.
+  # Lint ; les tests des objets tournent dans le job `tests`.
+  lint:
+    name: lint
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -24,7 +24,7 @@ jobs:
         with:
           persist-credentials: false
 
-      # 3.13.18 comme le job modele (noyau OCP sans wheel 3.15) : une seule version dans le dépôt.
+      # 3.13.18 comme le job tests (noyau OCP sans wheel 3.15) : une seule version dans le dépôt.
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.13.18"
@@ -37,8 +37,8 @@ jobs:
 
   # Modèles build123d de tous les objets et leurs tests pytest.
   # Les paquets pip (~900 Mo avec le noyau OCP) sont mis en cache, indexés sur requirements.txt.
-  modele:
-    name: modele
+  tests:
+    name: tests
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
